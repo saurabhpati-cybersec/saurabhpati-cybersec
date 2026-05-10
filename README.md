@@ -1,16 +1,28 @@
-## Hi there 👋
+# Saurabh Pati
 
-<!--
-**saurabhpati-cybersec/saurabhpati-cybersec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Security Engineer in India focused on AI Agent Security, MCP/RAG security, prompt injection defense, and SOC/SOAR detection engineering.
 
-Here are some ideas to get you started:
+I build practical security labs, eval harnesses, detection rules, and SOAR workflows for modern AI-agent risks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+- AI agent threat modeling
+- Prompt injection and indirect prompt injection defense
+- MCP tool poisoning and AI-agent supply-chain security
+- RAG poisoning and retrieval security
+- Agent permission boundaries and tool gateways
+- SOC/SOAR detection engineering for AI security incidents
+
+## Building
+
+- `ai-security-lab` — agent-first AI security lab with vulnerable/protected agents, attacks, defenses, and evals
+- `mcp-guardian` — MCP security scanner and policy gateway
+- `agent-threat-rules` — detection rules for AI-agent telemetry
+- `ai-agent-permission-gateway` — runtime permission gateway for AI tools
+- `rag-poison-lab` — RAG poisoning and memory poisoning lab
+
+## Background
+
+Security and automation engineer with hands-on experience in SOAR platforms, incident response workflows, automation engineering, and enterprise security operations.
+
+My goal is to build practical, measurable security controls for AI agents instead of relying on theory-only AI security discussions.
